@@ -1,4 +1,4 @@
-Fontend Developer
+Fullstack Developer
 
 ## ✉️ Contacts: 
 [<img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" align="left" width="26" alt="LinkedIn">](https://www.linkedin.com/in/vera-chernushina/)
